@@ -7,14 +7,14 @@
   "poll_ms": 250,
   "pid_file": "D:\\desktop\\dev-go\\ai-agent\\claude_code_src\\src\\.omx\\state\\notify-fallback.pid",
   "max_lifetime_ms": 21600000,
-  "tracked_files": 0,
+  "tracked_files": 1,
   "seen_turns": 0,
   "dispatch_drain": {
     "enabled": true,
     "max_per_tick": 5,
-    "run_count": 704,
+    "run_count": 2046,
     "leader_only": true,
-    "last_tick_at": "2026-04-08T11:33:30.218Z",
+    "last_tick_at": "2026-04-08T11:39:27.374Z",
     "last_result": {
       "processed": 0,
       "skipped": 0,
@@ -26,17 +26,17 @@
     "enabled": true,
     "leader_only": true,
     "stale_threshold_ms": 180000,
-    "precomputed_leader_stale": false,
-    "last_tick_at": "2026-04-08T11:33:30.218Z",
+    "precomputed_leader_stale": true,
+    "last_tick_at": "2026-04-08T11:39:27.375Z",
     "last_error": null,
-    "run_count": 704
+    "run_count": 2046
   },
   "ralph_continue_steer": {
     "enabled": true,
     "cadence_ms": 60000,
     "message": "Ralph loop active continue",
     "active": false,
-    "last_state_check_at": "2026-04-08T11:33:30.220Z",
+    "last_state_check_at": "2026-04-08T11:39:27.378Z",
     "last_sent_at": "",
     "cooldown_anchor_at": "",
     "last_reason": "blocked_by_current_session",
@@ -52,7 +52,7 @@
   "fallback_auto_nudge": {
     "enabled": true,
     "stall_ms": 5000,
-    "last_tick_at": "2026-04-08T11:33:30.219Z",
+    "last_tick_at": "2026-04-08T11:39:27.378Z",
     "last_turn_at": "2026-04-08T11:28:40.494Z",
     "last_turn_count": 0,
     "last_message": "",
